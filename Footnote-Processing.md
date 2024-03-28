@@ -1,0 +1,1 @@
+We decided that the original format of the footnotes was not helpful for most readers.  Instead, we moved the footnotes from the bottom of each page to where the footnote is referencing, and enclosed it in square brackets.  
